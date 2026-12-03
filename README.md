@@ -1592,6 +1592,7 @@
 ## Robotics
 
 - [Open problems in Robotics](https://scottlocklin.wordpress.com/2020/07/29/open-problems-in-robotics/)
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai): Curated references for robot learning, including simulators, datasets, benchmarks, and hardware.
 
 ## Chemistry
 
